@@ -7,7 +7,7 @@
 ## Grammar and spellcheck
 - Run the text across a grammar and spellcheck tool like Grammarly.
 - Check for and correct any errors.
-- Should in English US, not UK. Set system language and Grammarly language to English US to show correct suggestions.
+- Should be in English US, not UK. Set system language and Grammarly language to English US to show correct suggestions.
 
 ## Sentence voice
 - Should be active voice and not passive
